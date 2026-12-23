@@ -1,5 +1,12 @@
 # 🏗️ ArchMatrix Pro | 建筑空间矩阵生成器
 
+> **Online Demo (GitHub Pages):** <https://mentat-uran.github.io/ArchMatrix-Pro/>
+>
+> **ArchMatrix Pro** is a zero-dependency, single-file HTML5 tool (`matrix_generator.html`) for sketching architectural boundaries on 10×10 (2m) or 20×20 (1m) grids, running real-time Flood Fill closure detection, and exchanging 2D binary JSON matrices with Grasshopper, Python, or generative design pipelines.
+>
+> - **Interactive Grid & Undo:** Draw or erase boundaries with live exterior, boundary, and interior space feedback plus an undo history stack.
+> - **Standard JSON I/O:** Import and export binary `0`/`1` matrix arrays directly in the browser with no build step or external assets.
+
 ![Version](https://img.shields.io/badge/version-2.0.0-blue.svg) ![License](https://img.shields.io/badge/license-MIT-green.svg) ![Status](https://img.shields.io/badge/status-stable-success.svg)
 
 > **ArchMatrix Pro** 是一款专为计算性设计（Computational Design）和建筑生成算法开发的轻量级前端工具。它允许用户在网格化画布上绘制建筑边界，通过洪水填充算法（Flood Fill）实时计算内部空间，并导出供后续生成式AI模型使用的标准 JSON 矩阵数据。
